@@ -1,6 +1,6 @@
 ## Phase 0 — Repo bootstrap
 
-\[ ] **1. Initialize repo + tooling**
+\[x] **1. Initialize repo + tooling**
 
 * Create `/app`, `/tests`, `/runs/.gitkeep`, `/data`, `/db`, `/cli`, `/app/{agents,core,models}`.
 * Add `requirements.txt` with: `pydantic`, `sqlmodel`, `typer`, `pytest`, `black`, `ruff`, `strands-agents`.

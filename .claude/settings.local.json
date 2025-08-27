@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "Bash(touch:*)",
+      "Bash(python -m pip install:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(dir:*)",
+      "Bash(pip install:*)",
+      "Bash(move \"app\\cli\" \"cli\")",
+      "Bash(move \"app\\data\" \"data\")",
+      "Bash(move \"app\\db\" \"db\")",
+      "Bash(python -m pytest tests/ -v)",
+      "Bash(python -m pytest tests/ -v --tb=short)",
+      "Bash(/c/Users/mrsam/AppData/Local/Programs/Python/Python312/python.exe -m pip install -r requirements.txt)",
+      "Bash(python test:*)",
+      "Bash(python -m pytest tests/ --tb=no -q)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
