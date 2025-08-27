@@ -1,0 +1,1 @@
+"""Core deterministic logic modules for nutrition calculations and processing."""
