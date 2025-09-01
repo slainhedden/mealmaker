@@ -1,1 +1,0 @@
-"""Test suite for nutrition assistant app."""

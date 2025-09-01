@@ -1,1 +1,0 @@
-"""Optional observability and tracing helpers for Langfuse integration."""

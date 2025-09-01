@@ -1,1 +1,0 @@
-"""Nutrition Assistant App - Multi-agent workflow for meal planning and nutrition optimization."""

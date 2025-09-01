@@ -1,1 +1,0 @@
-"""Data files and resources for recipes, pricing, and package sizes."""
